@@ -1,0 +1,7 @@
+channels:
+  - bioconda
+  - conda-forge
+
+dependencies:
+  - bakta =1.11.3
+  - pyhmmer=0.10.15

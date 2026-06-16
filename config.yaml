@@ -1,0 +1,7 @@
+threads: 100
+prop_taxa: 0.9
+bakta_db_path: "/shared_data/baktadb/db"
+translation_table: 11
+organism: "Wolbachia"
+iqtree_model: "MFP"
+iqtree_threads: 100

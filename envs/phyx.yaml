@@ -1,0 +1,7 @@
+channels:
+  - bioconda
+  - conda-forge
+
+dependencies:
+  - phyx =1.1
+  - python=3.11
